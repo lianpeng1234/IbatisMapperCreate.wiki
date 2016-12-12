@@ -28,7 +28,6 @@ TableEntityObject.setOpenOrderBy(true).setIsOrderByCreatedTime(true).setIsOrderB
 TableEntityObject.setOpenGroupBy(true).setIsGroupByCreatedTime(true);
 
 //按照 创建时间 模糊查询
-
 TableEntityObject.setIsLikeCreatedTime(true).setCreatedTime(new Date());
 
 TableEntityObject 是根据表生成的实体类对象

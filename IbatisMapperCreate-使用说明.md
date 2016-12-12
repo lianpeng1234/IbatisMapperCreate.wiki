@@ -20,7 +20,7 @@ IbatisMapperCreate开源工具是根据表结构自动生成ibatis XML文件，�
 # 运行代码
 运行 com.lp.window.MainWindow 类中的 main 方法
 
-代码示例
+# 代码示例
 //OpenOrderBy 开启动态sql的order by排序，下面的语句意思是 根据 字段的 created_time 进行倒序排序
 TableEntityObject.setOpenOrderBy(true).setIsOrderByCreatedTime(true).setIsOrderByCreatedTimeDesc(true);
 //OpenGroupBy 开启动态sql的order by排序，下面的语句意思是 根据 字段的 created_time 进行倒序排序

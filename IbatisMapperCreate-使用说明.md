@@ -9,7 +9,7 @@ IbatisMapperCreate开源工具是根据表结构自动生成ibatis XML文件，�
 * commons-lang3-3.3.2.jar
 
 # 功能说明
-* 1. select 根据where条件查询数据，根据主键，索引（如果你的表结构有索引）查询数据，group by 分组，order by 正序排序、倒序排序，分页功能。
+* 1. select 根据where条件查询数据，模糊查询数据，根据主键，索引（如果你的表结构有索引）查询数据，group by 分组，order by 正序排序、倒序排序，分页功能。
 * 2. update 根据where条件更新数据，根据主键，索引（如果你的表结构有索引）更新数据。
 * 3. delete 根据where条件删除数据，根据主键，索引（如果你的表结构有索引）删除数据。
 * 4. insert 插入数据。
